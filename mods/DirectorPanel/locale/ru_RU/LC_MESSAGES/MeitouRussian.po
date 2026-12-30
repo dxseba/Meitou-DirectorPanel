@@ -1,0 +1,617 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "has weapon L"
+msgstr "Оружие L"
+
+msgid "has weapon R"
+msgstr "Оружие R"
+
+msgid "Open the director panel"
+msgstr "Открыть панель управления"
+
+msgid "Panel language"
+msgstr "Язык панели"
+
+msgid "The panel's own RU/EN switch sets it too."
+msgstr "Собственный переключатель RU/EN панели также устанавливает его."
+
+msgid "Characters healed: %d"
+msgstr "Персонажи исцелены: %d"
+
+msgid "Body part not found"
+msgstr "Часть тела не найдена"
+
+msgid "Strike on '%s': %s %.0f"
+msgstr "Забастовка на «%s»: %s %.0f"
+
+msgid "Knocked out for %.0f seconds"
+msgstr "Без сознания на %.0f сек."
+
+msgid "Coma until healed"
+msgstr "Кома, пока не исцелилась"
+
+msgid "Near death"
+msgstr "Близость смерти"
+
+msgid "Fully healed"
+msgstr "полностью исцелился"
+
+msgid "Hunger set"
+msgstr "Голодный набор"
+
+msgid "Splatter: %s, %s, power %.0f, times %d"
+msgstr "Распределитель: %s, %s, мощность %.0f, раз %d"
+
+msgid "From front"
+msgstr "Спереди"
+
+msgid "From behind"
+msgstr "Сзади, сзади"
+
+msgid "From left"
+msgstr "Слева"
+
+msgid "From right"
+msgstr "Справа"
+
+msgid "From above"
+msgstr "сверху"
+
+msgid "From below"
+msgstr "снизу"
+
+msgid "This character has no inventory"
+msgstr "У этого персонажа нет инвентаря."
+
+msgid "Inventory opened"
+msgstr "Инвентарь открыт"
+
+msgid "The character has no weapon equipped"
+msgstr "У персонажа нет оружия, оснащенного"
+
+msgid "Weapon drawn"
+msgstr "Оружие нарисовано"
+
+msgid "Combat mode cleared"
+msgstr "Боевой режим очищен"
+
+msgid "Weapon sheathed"
+msgstr "Оружие в оболочках"
+
+msgid "Poses unavailable"
+msgstr "Позы недоступны"
+
+msgid "Pose: "
+msgstr "Поза: "
+
+msgid "Items repainted: %d"
+msgstr "Перекрашенные предметы: %d"
+
+msgid "Bounty assigned"
+msgstr "Назначенная награда"
+
+msgid "Choose a faction first"
+msgstr "Сначала выберите фракцию"
+
+msgid "Characters spawned: %d"
+msgstr "Персонажи нерест: %d"
+
+msgid "That is the same faction."
+msgstr "Это та же самая фракция."
+
+msgid "Pick both factions."
+msgstr "Выберите обе фракции."
+
+msgid "Relation: %s -> %.0f, back -> %.0f"
+msgstr "Связь: %s -> %.0f, back ->%.0f"
+
+msgid "The character has no squad"
+msgstr "У персонажа нет отряда"
+
+msgid "Restoring behaviour is unavailable"
+msgstr "Восстановление поведения невозможно"
+
+msgid "Behaviour restored to normal"
+msgstr "Поведение восстановлено до нормального"
+
+msgid "All bounties cleared"
+msgstr "Все награды расчищены"
+
+msgid "Already known."
+msgstr "Уже известно."
+
+msgid "Learning failed. It may be known already."
+msgstr "Обучение провалилось. Возможно, это уже известно."
+
+msgid "Added: %ld"
+msgstr "Добавлено: %ld"
+
+msgid "The selected character has no stats."
+msgstr "Выбранный персонаж не имеет статистики."
+
+
+msgid "Left upper arm"
+msgstr "Левая верхняя часть"
+
+
+msgid "Right upper arm"
+msgstr "Правое верхнее плечо"
+
+
+msgid "Left forearm"
+msgstr "Левое предплечье"
+
+
+msgid "Right forearm"
+msgstr "Правое предплечье"
+
+
+msgid "Left thigh"
+msgstr "Левое бедро"
+
+
+msgid "Right thigh"
+msgstr "Правое бедро"
+
+
+msgid "Left calf"
+msgstr "Левый теленок"
+
+msgid "Right calf"
+msgstr "Правый теленок"
+
+msgid "Nobody selected."
+msgstr "Никто не выбирал."
+
+msgid "Character has no body parts."
+msgstr "У персонажа нет частей тела."
+
+msgid "Condition:"
+msgstr "Состояние:"
+
+msgid " dead"
+msgstr " мертвый"
+
+msgid "Strike a body part:"
+msgstr "Удар по части тела:"
+
+msgid "Damage:"
+msgstr "Урон:"
+
+msgid "Strike"
+msgstr "забастовка"
+
+msgid "Knock out for seconds"
+msgstr "Выбирай на секунды"
+
+msgid "Heal everything"
+msgstr "Исцелить все"
+
+msgid "Limb loss is stored separately from health. Below is each body part's state as the game sees it."
+msgstr "Потеря конечностей хранится отдельно от здоровья. Ниже приведено состояние каждой части тела, как это видит игра."
+
+msgid "Higher means more fed. Zero means death by starvation, so the button sets a value close to zero, not zero itself."
+msgstr "Выше значит больше кормить. Нуль означает смерть от голода, поэтому кнопка устанавливает значение, близкое к нулю, а не к нулю."
+
+msgid "Now: %.0f"
+msgstr "Сейчас: %.0f"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Feed fully"
+msgstr "Кормить полностью"
+
+msgid "Starving"
+msgstr "голодный"
+
+msgid "Starving but alive"
+msgstr "Голодный, но живой"
+
+msgid "Blood splatter on the ground:"
+msgstr "Брызги крови на землю:"
+
+msgid "Lands around the character. Health is untouched."
+msgstr "Земля вокруг персонажа. Здоровье остается нетронутым."
+
+msgid "Hit came from:"
+msgstr "Удар пришел из:"
+
+msgid "Splatter"
+msgstr "Щелкунчик"
+
+msgid "Effect on character:"
+msgstr "Влияние на характер:"
+
+msgid "Attaches an effect record to a bone, the way the game attaches sparks in combat. Health is not touched."
+msgstr "Прикрепляет запись эффекта к кости, как игра прикрепляет искры в бою. Здоровье не затрагивается."
+
+msgid "Blood only"
+msgstr "Только кровь"
+
+msgid "Bone:"
+msgstr "Кость:"
+
+msgid "Attach effect"
+msgstr "Эффект прикрепления"
+
+msgid "Looped on this character:"
+msgstr "Взгляд на этого персонажа:"
+
+msgid "No matching effect records."
+msgstr "Никаких записей о сопоставлении."
+
+msgid "Character inventory:"
+msgstr "Инвентарь персонажей:"
+
+msgid "Opens the normal inventory window for the character chosen above, the same one your own characters use. Pressing again closes it. The window itself"
+msgstr "Открывается обычное окно инвентаризации для персонажа, выбранного выше, то же самое, которое используют ваши собственные персонажи. Нажатие снова закрывает его. Само окно"
+
+msgid "Open inventory"
+msgstr "Открытый инвентарь"
+
+msgid "Moving items does not count as stealing"
+msgstr "Перемещение предметов не считается кражей"
+
+msgid "Clothing colours:"
+msgstr "Цвета одежды:"
+
+msgid "Paint worn items"
+msgstr "Покраска изношенных предметов"
+
+msgid "Choose a colour scheme first"
+msgstr "Сначала выберите цветовую схему"
+
+msgid "Weapon stance:"
+msgstr "Оружейная позиция:"
+
+msgid "Draw weapon"
+msgstr "Нарисовать оружие"
+
+msgid "Sheathe weapon"
+msgstr "Орудие перетягивания"
+
+msgid "Leave combat"
+msgstr "Оставьте бой"
+
+msgid "Keep weapon ready"
+msgstr "Держите оружие наготове"
+
+msgid "Idle pose:"
+msgstr "Поза бездельника:"
+
+msgid "These are the same poses the editor shows. The game may change the pose on its own once the character starts doing something."
+msgstr "Это те же позы, которые показывает редактор. Игра может изменить позу самостоятельно, как только персонаж начинает что-то делать."
+
+msgid "Set pose"
+msgstr "Установить позу"
+
+msgid "Cut type:"
+msgstr "Тип среза:"
+
+msgid "\"Bloodbath\" mode"
+msgstr "Режим \"Кровавая ванна\""
+
+msgid "Adds more blood to bladed carnage"
+msgstr "Добавляет больше крови к кровавой бойне"
+
+msgid "Blood on body:"
+msgstr "Кровь на теле:"
+
+msgid "0 - clean, 1 - as if all health is lost, 2 - the body part is fully covered. Wounds are not changed."
+msgstr "0 - чисто, 1 - как будто все здоровье потеряно, 2 - часть тела полностью покрыта. Раны не меняются."
+
+msgid "Custom body blood"
+msgstr "Обычная кровь тела"
+
+msgid "Text above characters:"
+msgstr "Текст выше символов:"
+
+msgid "For filming: 100% - as in the game, 0% - completely hidden. Conversations and actions go on as usual, only the look changes."
+msgstr "Для съёмок: 100% — как в игре, 0% — полностью скрыты. Разговоры и действия идут как обычно, меняется только внешний вид."
+
+msgid "Speech above heads:"
+msgstr "Речь выше головы:"
+
+msgid "Pop-up text (cats, work):"
+msgstr "Всплывающий текст (катов, работа):"
+
+msgid "Write data to the log"
+msgstr "Записать данные в журнал"
+
+msgid "Written. Send me the log."
+msgstr "Написано. Пришли мне бревно."
+
+msgid "Prototype grade"
+msgstr "Сорт прототипа"
+
+msgid "Shoddy grade"
+msgstr "Шотландский класс"
+
+msgid "Standard grade"
+msgstr "Стандартный класс"
+
+msgid "High grade"
+msgstr "Высокое качество"
+
+msgid "Specialist grade"
+msgstr "Специализированный специалист"
+
+msgid "Giving items:"
+msgstr "Предоставляю предметы:"
+
+msgid "Selected:"
+msgstr "Выбрано:"
+
+msgid "Quantity:"
+msgstr "Количество:"
+
+msgid "Give"
+msgstr "давать"
+
+msgid "Heal all squads"
+msgstr "Исцелить все отряды"
+
+msgid "Weapons"
+msgstr "оружие"
+
+msgid "Manufacturer:"
+msgstr "Производитель:"
+
+msgid "Grade:"
+msgstr "Класс:"
+
+msgid "Give money:"
+msgstr "Дайте денег:"
+
+msgid "Amount:"
+msgstr "Сумма:"
+
+msgid "Tick all"
+msgstr "Всем тикать"
+
+msgid "Untick all"
+msgstr "Развяжи все"
+
+msgid "Apply to everyone selected"
+msgstr "Применить ко всем выбранным"
+
+msgid "Value:"
+msgstr "Значение:"
+
+msgid "Apply value"
+msgstr "Применяемая стоимость"
+
+msgid "No stat is ticked"
+msgstr "Статистика не тикает"
+
+msgid "Current bounty: %d"
+msgstr "Текущее вознаграждение: %d"
+
+msgid "Assign"
+msgstr "Назначать"
+
+msgid "Clear all bounties"
+msgstr "Очистить все награды"
+
+msgid "Melee Attack"
+msgstr "Нападение Мели"
+
+msgid "Melee Defence"
+msgstr "Оборона Мели"
+
+msgid "Martial Arts"
+msgstr "Боевые искусства"
+
+msgid "Heavy Weapons"
+msgstr "Тяжелое оружие"
+
+msgid "Precision Shooting"
+msgstr "Точная стрельба"
+
+msgid "Weapon Smith"
+msgstr "Оружейник"
+
+msgid "Armour Smith"
+msgstr "Бронник"
+
+msgid "Bow Smith"
+msgstr "Боу Смит"
+
+msgid "Field Medic"
+msgstr "Полевой врач"
+
+msgid "Center"
+msgstr "Центр"
+
+msgid "Search:"
+msgstr "Поиск:"
+
+msgid "Current position:  X %.0f"
+msgstr "Текущая позиция: X %.0f"
+
+msgid "Current position: nobody selected"
+msgstr "Нынешняя позиция: никто не выбран"
+
+msgid "Teleport by map. While the director panel is open, open the in-game map and Shift + left-click the spot you want. The selected characters will move there."
+msgstr "Телепорт по карте. Пока панель режиссёра открыта, откройте внутриигровую карту и Shift + left- щелкните место, которое вы хотите. Отобранные персонажи будут перемещаться туда."
+
+msgid "Teleport to coordinates:"
+msgstr "Телепорт для координации:"
+
+msgid "Teleport"
+msgstr "Телепорт"
+
+msgid "Add a point:"
+msgstr "Добавить пункт:"
+
+msgid "By character position"
+msgstr "Позиция персонажа"
+
+msgid "By coordinates"
+msgstr "По координатам"
+
+msgid "Enter a point name"
+msgstr "Введите имя точки"
+
+msgid "Point added: "
+msgstr "Добавлено: "
+
+msgid "Could not save the points list"
+msgstr "Не удалось сохранить список баллов"
+
+msgid "Saved points:"
+msgstr "Сэкономленные баллы:"
+
+msgid "Teleport to point"
+msgstr "Телепорт в точку"
+
+msgid "New name:"
+msgstr "Новое имя:"
+
+msgid "Save##rn"
+msgstr "Сохранить##rn"
+
+msgid "Cancel##rn"
+msgstr "Отмена##rn"
+
+msgid "Point renamed"
+msgstr "Точка переименована"
+
+msgid "Time of day:"
+msgstr "Время суток:"
+
+msgid "Warning: changing the normal flow of time may cause some game mechanics to work incorrectly."
+msgstr "Предупреждение: изменение нормального течения времени может привести к неправильной работе некоторых игровых механик."
+
+msgid "Game clock not found. Time control works only in version 1.0.65 under RE_Kenshi and only in a loaded world."
+msgstr "Игровые часы не найдены. Контроль времени работает только в версии 1.0.65 В рамках RE_Kenshi и только в загруженном мире."
+
+msgid "Now: day %d, %02d:%02d"
+msgstr "Сейчас: день %d, %02d: %02d"
+
+msgid "Freeze time"
+msgstr "Время замораживания"
+
+msgid "Time only moves forward: if the chosen hour is earlier than now, it becomes the next day."
+msgstr "Время движется только вперед: если выбранный час раньше, чем сейчас, то он становится следующим днем."
+
+msgid "Hour:"
+msgstr "Час:"
+
+msgid "Minutes:"
+msgstr "Минуты:"
+
+msgid "Set time"
+msgstr "Установи время"
+
+msgid "Time set: %02d:%02d"
+msgstr "Время: %02d:%02d"
+
+msgid "Could not set the time"
+msgstr "Не удалось установить время"
+
+msgid "Animals and machines"
+msgstr "Животные и машины"
+
+msgid "Spawn settings:"
+msgstr "Настройки Spawn:"
+
+msgid "Distance, metres:"
+msgstr "Расстояние, метров:"
+
+msgid "Join player squad"
+msgstr "Присоединяйтесь к команде игроков"
+
+msgid "A character carries no faction of its own: the squad gives it one. So pick a faction yourself."
+msgstr "Персонаж не несет в себе никакой фракции: отряд дает ей одну. Выберите фракцию самостоятельно."
+
+msgid "Faction:"
+msgstr "Фракция:"
+
+msgid "No faction selected"
+msgstr "Фракция не выбрана"
+
+msgid "Attitude to the player:"
+msgstr "Отношение к игроку:"
+
+msgid "Spawn"
+msgstr "Спаун"
+
+msgid "Faction's attitude to the player:"
+msgstr "Отношение фракции к игроку:"
+
+msgid "The relation is set both ways at once. Minus means enemies, zero neutral, plus allies."
+msgstr "Связь устанавливается двумя путями одновременно. Минус означает врагов, ноль нейтральных, плюс союзников."
+
+msgid "Relation:"
+msgstr "Связь:"
+
+msgid "Apply new relation"
+msgstr "Применять новые отношения"
+
+msgid "Set relations between two factions:"
+msgstr "Установить отношения между двумя фракциями:"
+
+msgid "First:"
+msgstr "Во-первых:"
+
+msgid "Second:"
+msgstr "Во-вторых:"
+
+msgid "Current relation"
+msgstr "Текущее соотношение"
+
+msgid "Link both directions"
+msgstr "Свяжите оба направления"
+
+msgid "Granted directly, with no blueprints or bench. Already known ones are marked."
+msgstr "Предоставляется напрямую, без чертежей или скамейки. Уже известные отмечены."
+
+msgid "Hide known"
+msgstr "Прятаться известно"
+
+msgid "Learn"
+msgstr "Учиться"
+
+msgid "Behaviour is defined by a package attached to a squad, not to a single character. Leave the separate option on so only this character gets it."
+msgstr "Поведение определяется пакетом, прикрепленным к отряду, а не к одному персонажу. Оставьте отдельный вариант, так что только этот персонаж получает его."
+
+msgid "Now:"
+msgstr "Теперь:"
+
+msgid "Apply behaviour"
+msgstr "Применять поведение"
+
+msgid "Restore normal behaviour"
+msgstr "Восстановить нормальное поведение"
+
+msgid "Separate into own squad"
+msgstr "Отдельно в свой отряд"
+
+msgid "This opens the same editor used at character creation. Everything changed there applies to the selected character, including the idle pose."
+msgstr "Это открывает тот же редактор, который используется при создании персонажей. Все, что там изменилось, относится к выбранному персонажу, в том числе и праздная поза."
+
+msgid "Open appearance editor"
+msgstr "Open Внешний вид редактора"
+
+msgid "Editor opened"
+msgstr "Открылся редактор"
+
+msgid "Editor unavailable"
+msgstr "Редактор отсутствует"
+
+msgid "Director Panel"
+msgstr "Группа экспертов"
+
+msgid "Working with character:"
+msgstr "Работа с персонажем:"
+
+msgid "Lammy's Director Panel"
+msgstr "Группа директоров Lammy"
+
+msgid "Спавн npc"
+msgstr "СПбнпк"

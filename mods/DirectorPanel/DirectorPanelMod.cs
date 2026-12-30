@@ -21,6 +21,7 @@ public sealed class DirectorPanelMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         DirectorSystem.Purpose = context.RngPurpose;
         Settings.Language = context.Language.StartsWith("ru", StringComparison.OrdinalIgnoreCase) ? PanelSettings.Russian : PanelSettings.English;
         var group = context.AddSettings(Settings);
